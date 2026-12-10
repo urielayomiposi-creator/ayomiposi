@@ -1,35 +1,160 @@
-<main>
-        <section id="home">
-            <h2>✨ Welcome to Adonai Candy’s Treat!</h2>
-            <p>We prepare tasty, fresh treats for birthdays, weddings, anniversaries, gatherings and every special celebration! Everything is made with so much love and the finest ingredients ❤️</p>
-        </section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADONAI CANDY’S TREAT — Pastries, Drinks, Parfait & Custom Cakes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #fff0e6, #ffe4d6);
+            padding: 0;
+            color: #4b2e2e;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 {
+            font-size: clamp(2rem, 6vw, 3rem);
+            color: #b74b23;
+            margin-bottom: 12px;
+            text-shadow: 2px 2px 4px rgba(183, 75, 35, 0.15);
+        }
+        .tagline {
+            font-size: clamp(1.1rem, 3vw, 1.3rem);
+            color: #7c4122;
+        }
+        nav {
+            margin-top: 25px;
+        }
+        nav a {
+            display: inline-block;
+            margin: 10px 14px;
+            text-decoration: none;
+            color: #b74b23;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+        }
+        nav a:hover {
+            color: #913718;
+            transform: scale(1.08);
+        }
+        section {
+            background: rgba(255, 255, 255, 0.88);
+            padding: 32px;
+            border-radius: 20px;
+            margin-bottom: 28px;
+            box-shadow: 0 6px 18px rgba(183, 75, 35, 0.14);
+            border-left: 6px solid #e67e44;
+        }
+        h2 {
+            color: #b74b23;
+            margin-bottom: 20px;
+            font-size: clamp(1.5rem, 4vw, 1.8rem);
+        }
+        ul {
+            list-style: none;
+        }
+        li {
+            padding: 12px 0;
+            font-size: 1.1rem;
+            padding-left: 10px;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 1.15rem;
+            margin-top: 22px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+            transition: all 0.3s ease;
+        }
+        .whatsapp-btn:hover {
+            background: #1ebe5b;
+            transform: translateY(-3px);
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #7c4122;
+        }
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px 14px;
+            }
+            section {
+                padding: 22px;
+            }
+            nav a {
+                margin: 7px 9px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎂 ADONAI CANDY’S TREAT</h1>
+            <p class="tagline">Delicious pastries, refreshing drinks, creamy parfait & beautifully custom‑made cakes!</p>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#products">Our Products</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact & Orders</a>
+            </nav>
+        </header>
 
-        <section id="products">
-            <h2>🍰 What We Offer</h2>
-            <ul>
-                <li>🥐 Fresh, tasty pastries</li>
-                <li>🧃 Refreshing drinks</li>
-                <li>🍨 Creamy, delicious parfait</li>
-                <li>🎂 Beautiful custom‑made cakes for every occasion!</li>
-            </ul>
-        </section>
+        <main>
+            <section id="home">
+                <h2>✨ Welcome to Adonai Candy’s Treat!</h2>
+                <p>We prepare tasty, fresh treats for birthdays, weddings, anniversaries, gatherings and every special celebration! Everything is made with so much love and the finest ingredients ❤️</p>
+            </section>
 
-        <section id="about">
-            <h2>💛 About Us</h2>
-            <p>Adonai Candy’s Treat was born from a passion for making beautiful, mouth‑watering treats that bring joy to every celebration! Every single item we make is carefully prepared with the best ingredients and lots of care.</p>
-        </section>
+            <section id="products">
+                <h2>🍰 What We Offer</h2>
+                <ul>
+                    <li>🥐 Fresh, tasty pastries</li>
+                    <li>🧃 Refreshing drinks</li>
+                    <li>🍨 Creamy, delicious parfait</li>
+                    <li>🎂 Beautiful custom‑made cakes for every occasion!</li>
+                </ul>
+            </section>
 
-        <section id="contact">
-            <h2>📞 To Place Your Order</h2>
-            <p>📞 Phone: <strong>09067589270</strong></p>
-            <p>📧 Email: <strong>doyintijani@gmail.com</strong></p>
-            <br>
-            <p>Click the green button below to chat with us directly on WhatsApp to place your order or ask any questions!</p>
-            <a class="whatsapp-btn" href="https://wa.me/2349067589270?text=Hello!%20I%20would%20like%20to%20place%20an%20order%20or%20ask%20about%20your%20treats!" target="_blank">💬 CHAT ON WHATSAPP</a>
-        </section>
-    </main>
+            <section id="about">
+                <h2>💛 About Us</h2>
+                <p>Adonai Candy’s Treat was born from a passion for making beautiful, mouth‑watering treats that bring joy to every celebration! Every single item we make is carefully prepared with the best ingredients and lots of care.</p>
+            </section>
 
-    <footer>
-        <p>© 2026 ADONAI CANDY’S TREAT — Made with love ❤️</p>
-    </footer>
-</div>
+            <section id="contact">
+                <h2>📞 To Place Your Order</h2>
+                <p>📞 Phone: <strong>09067589270</strong></p>
+                <p>📧 Email: <strong>doyintijani@gmail.com</strong></p>
+                <br>
+                <p>Click the green button below to chat with us directly on WhatsApp to place your order or ask any questions!</p>
+                <a class="whatsapp-btn" href="https://wa.me/2349067589270?text=Hello!%20I%20would%20like%20to%20place%20an%20order%20or%20ask%20about%20your%20treats!" target="_blank">💬 CHAT ON WHATSAPP</a>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 ADONAI CANDY’S TREAT — Made with love ❤️</p>
+        </footer>
+    </div>
+</body>
+</html>
